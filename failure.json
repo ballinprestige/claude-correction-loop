@@ -1,0 +1,42 @@
+{
+ "failed": [
+  {
+   "actual": 5,
+   "expected": null,
+   "id": "same_store_wrong_sku",
+   "input": {
+    "rows": [
+     {
+      "qty": 5,
+      "sku": "K1",
+      "store": "S1"
+     }
+    ],
+    "sku": "K2",
+    "store": "S1"
+   }
+  },
+  {
+   "actual": 3,
+   "expected": 5,
+   "id": "store_row_before_match",
+   "input": {
+    "rows": [
+     {
+      "qty": 3,
+      "sku": "K2",
+      "store": "S1"
+     },
+     {
+      "qty": 5,
+      "sku": "K1",
+      "store": "S1"
+     }
+    ],
+    "sku": "K1",
+    "store": "S1"
+   }
+  }
+ ],
+ "schema": "clc-failure/1"
+}

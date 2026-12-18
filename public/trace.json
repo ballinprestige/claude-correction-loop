@@ -1,0 +1,158 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "candidate_file": "attempt_1_candidate.py",
+   "candidate_sha256": "c97611a10a1870db07c4718b0c3104fcf7c000b1178aa19831d4cb6b1125e471",
+   "cases": [
+    {
+     "actual": null,
+     "expected": null,
+     "id": "empty_rows",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": 5,
+     "id": "match_both",
+     "ok": true
+    },
+    {
+     "actual": null,
+     "expected": null,
+     "id": "missing_store",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": 5,
+     "id": "opposing_branches_first",
+     "ok": true
+    },
+    {
+     "actual": 9,
+     "expected": 9,
+     "id": "opposing_branches_second",
+     "ok": true
+    },
+    {
+     "actual": null,
+     "expected": null,
+     "id": "same_sku_wrong_store",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": null,
+     "id": "same_store_wrong_sku",
+     "ok": false
+    },
+    {
+     "actual": 3,
+     "expected": 5,
+     "id": "store_row_before_match",
+     "ok": false
+    },
+    {
+     "actual": 0,
+     "expected": 0,
+     "id": "zero_beside_other_branch",
+     "ok": true
+    },
+    {
+     "actual": 0,
+     "expected": 0,
+     "id": "zero_is_a_quantity",
+     "ok": true
+    }
+   ],
+   "decision": "fail",
+   "failed_ids": [
+    "same_store_wrong_sku",
+    "store_row_before_match"
+   ],
+   "input_digest": "58a78f75eb543e6aa7224985796474faab7446772c000d7836b8877725f3f728",
+   "output_digest": "d2740a00f78a58732ea03259d27e7ebde532fa8c7f643f6f24731dedf2c95989"
+  },
+  {
+   "attempt": 2,
+   "candidate_file": "attempt_2_candidate.py",
+   "candidate_sha256": "90012020b0d7ef0b7bb8a26e87a9bd7b6af5233d9159e8c8f83146126d9f7c08",
+   "cases": [
+    {
+     "actual": null,
+     "expected": null,
+     "id": "empty_rows",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": 5,
+     "id": "match_both",
+     "ok": true
+    },
+    {
+     "actual": null,
+     "expected": null,
+     "id": "missing_store",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": 5,
+     "id": "opposing_branches_first",
+     "ok": true
+    },
+    {
+     "actual": 9,
+     "expected": 9,
+     "id": "opposing_branches_second",
+     "ok": true
+    },
+    {
+     "actual": null,
+     "expected": null,
+     "id": "same_sku_wrong_store",
+     "ok": true
+    },
+    {
+     "actual": null,
+     "expected": null,
+     "id": "same_store_wrong_sku",
+     "ok": true
+    },
+    {
+     "actual": 5,
+     "expected": 5,
+     "id": "store_row_before_match",
+     "ok": true
+    },
+    {
+     "actual": 0,
+     "expected": 0,
+     "id": "zero_beside_other_branch",
+     "ok": true
+    },
+    {
+     "actual": 0,
+     "expected": 0,
+     "id": "zero_is_a_quantity",
+     "ok": true
+    }
+   ],
+   "decision": "pass",
+   "failed_ids": [],
+   "input_digest": "3530262a9876f60dc62455dc63d4c2258abac274bd5734cb725a9361c7aaf507",
+   "output_digest": "0a388ad0d5ab621a6933995f723f1af0fc54588ade8d7617ed5fbafcba24ce7a"
+  }
+ ],
+ "builder_sessions": 2,
+ "examiner_sessions": 2,
+ "job": "stock-lookup",
+ "kind": "measured_live_trace",
+ "reason": "pass_after_1_correction(s)",
+ "schema": "clc-trace/1",
+ "script_sha256": "3ca57e2cb2f447d64bc5bcef6e56577f549ccb63adfc770d39b7bad62a86e5c6",
+ "status": "accepted",
+ "suite_sha256": "b006c183867e3c3fc58de9bae8f69c4fc2cd78500fcc4ff4a24c0f526d48417f"
+}
